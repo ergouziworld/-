@@ -1,0 +1,61 @@
+﻿reason_id,reason_name,comment_id,platform,post_context,comment_text,verify_match,verify_confidence,verify_reason,display_quote,verified_at
+identity_display,身份展示 / 晒类型,comment_cbcfc45a9d0daf41,bilibili,【互动视频】MBTI十六型人格性格指标测试完全版，包括分析解读人物介绍,INTP[微笑],1,0.95,身份标签自述,INTP[微笑],2026-05-05T13:39:00.713360+00:00
+identity_display,身份展示 / 晒类型,comment_834a92d107adb839,bilibili,【虎扑】MBTI16型人格评分榜,ENFP-T路过,1,0.95,身份标签自述,ENFP-T路过,2026-05-05T13:39:00.713360+00:00
+identity_display,身份展示 / 晒类型,comment_e3efc9dea8990f4f,bilibili,【MBTI】10分钟教你如何自测MBTI！别再做乱七八糟的测试题了,intp[微笑],1,0.95,身份标签自述,intp[微笑],2026-05-05T13:39:00.713360+00:00
+identity_display,身份展示 / 晒类型,comment_b91cd8f877c2de63,bilibili,【MBTI】从夯到拉瑞平16人格（纯主观）,isfp日常消失,1,0.95,身份标签自述,isfp日常消失,2026-05-05T13:39:00.713360+00:00
+identity_display,身份展示 / 晒类型,comment_e390b96e555f2e05,bilibili,【MBTI】从夯到拉瑞平16人格（纯主观）,我是intj-a,1,0.95,身份标签自述,我是intj-a,2026-05-05T13:39:00.713360+00:00
+seek_similar,寻找同类 / 归属,comment_5cf0aae5853bf43c,bilibili,SBTI是什么梗【梗指南】,找到同类了😭😭😭,1,0.92,寻找同类/归属感,找到同类了😭😭😭,2026-05-05T13:39:00.713360+00:00
+seek_similar,寻找同类 / 归属,comment_5c0a9a7afdf12b75,bilibili,SBTI是什么梗【梗指南】,有入跟我一样不🤔,1,0.92,寻找同类/归属感,有入跟我一样不🤔,2026-05-05T13:39:00.713360+00:00
+seek_similar,寻找同类 / 归属,comment_3199231bf3816a6d,bilibili,MBTI人格类型测试（93题版）+答后凯尔西人格气质+MBTI详细分析,ESFP没得的么,1,0.92,寻找同类/归属感,ESFP没得的么,2026-05-05T13:39:00.713360+00:00
+seek_similar,寻找同类 / 归属,comment_8984ec5859699066,bilibili,sbti人格测试全图鉴从夯到拉排名,有没有人跟我一样的,1,0.92,寻找同类/归属感,有没有人跟我一样的,2026-05-05T13:39:00.713360+00:00
+seek_similar,寻找同类 / 归属,comment_f896e39109cac9b3,bilibili,sbti人格测试全图鉴从夯到拉排名,有没有跟我一样的？,1,0.92,寻找同类/归属感,有没有跟我一样的？,2026-05-05T13:39:00.713360+00:00
+invite_interaction,邀请互动 / 求判断,comment_d0492daa12e9a69e,bilibili,【虎扑】MBTI16型人格评分榜,我不允许谁没有测,1,0.9,邀请互动/求判断,我不允许谁没有测,2026-05-05T13:39:00.713360+00:00
+invite_interaction,邀请互动 / 求判断,comment_1f53c60b6a2eedac,bilibili,3分钟介绍16型人格,我不允许谁没有测,1,0.9,邀请互动/求判断,我不允许谁没有测,2026-05-05T13:39:00.713360+00:00
+invite_interaction,邀请互动 / 求判断,comment_863b7c4fac54ef09,bilibili,【互动视频】MBTI十六型人格性格指标测试完全版，包括分析解读人物介绍,我不允许谁没有测,1,0.85,符合邀请互动类别,我不允许谁没有测,2026-05-05T13:39:00.713360+00:00
+invite_interaction,邀请互动 / 求判断,comment_bf6a72e6aaab9045,bilibili,【MBTI】10分钟教你如何自测MBTI！别再做乱七八糟的测试题了,那我是intj？,1,0.85,符合邀请互动类别,那我是intj？,2026-05-05T13:39:00.713360+00:00
+invite_interaction,邀请互动 / 求判断,comment_cf1c1565c6208e81,bilibili,【MBTI】10分钟教你如何自测MBTI！别再做乱七八糟的测试题了,intj喜欢什么,1,0.85,符合邀请互动类别,intj喜欢什么,2026-05-05T13:39:00.713360+00:00
+self_understanding,自我理解,comment_fc9718351ac301fc,bilibili,【互动视频】MBTI十六型人格性格指标测试完全版，包括分析解读人物介绍,感觉我在左右脑互博,1,0.85,可用于自我理解演示,感觉我在左右脑互博,2026-05-05T13:39:00.713360+00:00
+self_understanding,自我理解,comment_7b1e22365520ccd7,bilibili,【整活向】MBTI十六型人格刻板印象,我intp经常走神,1,0.85,可用于自我理解演示,我intp经常走神,2026-05-05T13:39:00.713360+00:00
+self_understanding,自我理解,comment_d0d6aa8a83bfa462,bilibili,【虎扑】MBTI16型人格评分榜,矛盾集合体[嗑瓜子],1,0.85,可用于自我理解演示,矛盾集合体[嗑瓜子],2026-05-05T13:39:00.713360+00:00
+self_understanding,自我理解,comment_cb81ebe4701355aa,bilibili,【互动视频】MBTI十六型人格性格指标测试完全版，包括分析解读人物介绍,estp我之前测的是entp啊,1,0.65,通过测试解释自我,estp我之前测的是entp啊,2026-05-05T13:47:11.183353+00:00
+self_understanding,自我理解,comment_2678caf1d1df8088,bilibili,【MBTI】从夯到拉瑞平16人格（纯主观）,我也是infp，差不多也是这样,1,0.7,通过测试解释自我,我也是infp，差不多也是这样,2026-05-05T13:47:11.183353+00:00
+self_acceptance,自我接纳,comment_b03a7bc39a834252,bilibili,MBTI人格类型测试（93题版）+答后凯尔西人格气质+MBTI详细分析,hhh说不定是潜在的优点呢,1,0.85,可用于自我接纳演示,hhh说不定是潜在的优点呢,2026-05-05T13:39:00.713360+00:00
+self_acceptance,自我接纳,comment_aa4462de9cd07c65,bilibili,MBTI 16人格的优缺点大全！！！,不喜欢自己，但喜欢理想化的自己或性转的自己,1,0.75,可用于自我接纳演示,不喜欢自己，但喜欢理想化的自己或性转的自己,2026-05-05T13:39:00.713360+00:00
+self_acceptance,自我接纳,comment_6bd334d988fd50c5,bilibili,【MBTI】10分钟教你如何自测MBTI！别再做乱七八糟的测试题了,如果不接纳自己，要求自己当enfp更累[笑哭],1,0.85,可用于自我接纳演示,如果不接纳自己，要求自己当enfp更累,2026-05-05T13:39:00.713360+00:00
+self_acceptance,自我接纳,comment_e4f41ef1f4b06c2b,bilibili,【MBTI】从夯到拉瑞平16人格（纯主观）,也没那么差啦，你就是你，即使是infp也是你，即使不是infp也是你，没必要跟自己过不去。,1,0.95,"Chinese, max 24 Chinese characters",你就是你，没必要跟自己过不去,2026-05-05T13:39:00.713360+00:00
+self_acceptance,自我接纳,comment_8e853f9b86e7c1ef,bilibili,中国人的MBTI各种性格人数比例,对自己足够了解呀，虽然看描述INTP、INFJ、ENFP这几个都有很多共鸣点，但是一看INFP我就确定了这个才是我，荣格八维的功能栈排序也完全吻合。 而且我是I值N值F值P值都非常极端的人，我身边稍微了解我的人用二分法都能猜出来，最重要的是做了十几次不同的题结果都是铁打的infp没变过…… 就，没有让我觉得是误测的理由啊。 虽然就算是误测也无所谓，反正我自己是哪个人格我就喜欢哪个人格，但还是完全没有误测的可能性。,1,0.9,明确自我认同与接纳,我就确定了这个才是我,2026-05-05T13:47:11.183353+00:00
+self_mockery,自嘲玩梗,comment_7d1f1f3735128543,bilibili,mbti智商排名（大数据统计）,还没看，我必是垫底,1,0.95,"Chinese, max 24 Chinese characters",我必是垫底,2026-05-05T13:39:00.713360+00:00
+self_mockery,自嘲玩梗,comment_3f523b04ff26ba3e,bilibili,mbti智商排名（大数据统计）,我是英语傻子[笑哭],1,0.95,"Chinese, max 24 Chinese characters",我是英语傻子,2026-05-05T13:39:00.713360+00:00
+self_mockery,自嘲玩梗,comment_4a850d399a1adb8c,bilibili,mbti智商排名（大数据统计）,对不起，给intp丢脸了,1,0.95,"Chinese, max 24 Chinese characters",对不起，给intp丢脸了,2026-05-05T13:39:00.713360+00:00
+self_mockery,自嘲玩梗,comment_eae50417f6135ab2,bilibili,sbti人格测试全图鉴从夯到拉排名,测了三次都是小丑，我不行了,1,0.95,"Chinese, max 24 Chinese characters",测了三次都是小丑,2026-05-05T13:39:00.713360+00:00
+self_mockery,自嘲玩梗,comment_5f34822f5e0eb2a7,bilibili,SBTI是什么梗【梗指南】,我是屌丝[颂乐人偶_眯眼笑],1,0.95,"Chinese, max 24 Chinese characters",我是屌丝,2026-05-05T13:39:00.713360+00:00
+trend_entertainment,跟风娱乐,comment_47d85e74525e5046,bilibili,【虎扑】MBTI16型人格评分榜,这个测得好准啊🤩,1,0.95,"Chinese, max 24 Chinese characters",这个测得好准啊,2026-05-05T13:39:00.713360+00:00
+trend_entertainment,跟风娱乐,comment_768fbbc2b98a2990,bilibili,【虎扑】MBTI16型人格评分榜,这个测得好准啊🤩,1,0.95,"Chinese, max 24 Chinese characters",这个测得好准啊,2026-05-05T13:39:00.713360+00:00
+trend_entertainment,跟风娱乐,comment_6481070ba590183e,bilibili,sbti人格测试全图鉴从夯到拉排名,纯分享，测就完了,1,0.95,"Chinese, max 24 Chinese characters",纯分享，测就完了,2026-05-05T13:39:00.713360+00:00
+trend_entertainment,跟风娱乐,comment_3b7ef460584a4d53,bilibili,【整活向】MBTI十六型人格刻板印象,enfj要笑吐了,1,0.95,"Chinese, max 24 Chinese characters",enfj要笑吐了,2026-05-05T13:39:00.713360+00:00
+trend_entertainment,跟风娱乐,comment_3b2703a45d7a00d8,bilibili,【整活向】MBTI十六型人格刻板印象,istp狠狠真实,1,0.95,"Chinese, max 24 Chinese characters",istp狠狠真实,2026-05-05T13:39:00.713360+00:00
+rarity_uniqueness,稀有 / 特别感,comment_97e28ce2d70236b8,bilibili,【MBTI】从夯到拉瑞平16人格（纯主观）,那估计就没几个了。,1,0.95,"Chinese, max 24 Chinese characters",那估计就没几个了,2026-05-05T13:39:00.713360+00:00
+rarity_uniqueness,稀有 / 特别感,comment_d7b5791853607a8c,bilibili,【互动视频】MBTI十六型人格性格指标测试完全版，包括分析解读人物介绍,INTJ女可太少了～,1,0.85,稀有 / 特别感,INTJ女可太少了,2026-05-05T13:39:00.713360+00:00
+rarity_uniqueness,稀有 / 特别感,comment_f3c69a23268a02c4,bilibili,【互动视频】MBTI十六型人格性格指标测试完全版，包括分析解读人物介绍,只有3%的人，真的少,1,0.83,稀有 / 特别感,只有3%的人，真的少,2026-05-05T13:39:00.713360+00:00
+rarity_uniqueness,稀有 / 特别感,comment_906dc2230a63769d,bilibili,sbti人格测试全图鉴从夯到拉排名,我只能说这个真是少数么？,1,0.7,稀有 / 特别感,我只能说这个真是少数么？,2026-05-05T13:39:00.713360+00:00
+rarity_uniqueness,稀有 / 特别感,comment_de3a2be3465d9aec,bilibili,MBTI人格类型测试（93题版）+答后凯尔西人格气质+MBTI详细分析,我们这种人很少么[笑哭],1,0.75,稀有 / 特别感,我们这种人很少么,2026-05-05T13:39:00.713360+00:00
+skepticism_critique,质疑批评,comment_737c70b7b56a85bc,bilibili,mbti智商排名（大数据统计）,严重怀疑刻板印象,1,0.8,质疑批评,严重怀疑刻板印象,2026-05-05T13:39:00.713360+00:00
+skepticism_critique,质疑批评,comment_ccfd6b574015605f,bilibili,【虎扑】MBTI16型人格评分榜,信这个的这辈子有了,1,0.78,质疑批评,信这个的这辈子有了,2026-05-05T13:39:00.713360+00:00
+skepticism_critique,质疑批评,comment_58ca520849e0b2cb,bilibili,MBTI 16人格的优缺点大全！！！,intp还真有点准,1,0.75,质疑批评,intp还真有点准,2026-05-05T13:39:00.713360+00:00
+skepticism_critique,质疑批评,comment_6b6582cc051b8fac,bilibili,【MBTI】从夯到拉瑞平16人格（纯主观）,这个靠谱吗[藏狐],1,0.72,质疑批评,这个靠谱吗,2026-05-05T13:39:00.713360+00:00
+skepticism_critique,质疑批评,comment_44802380d4baeb94,bilibili,【MBTI】从夯到拉瑞平16人格（纯主观）,这音乐判定没啥逻辑的,1,0.92,质疑测试逻辑,这音乐判定没啥逻辑的,2026-05-05T13:47:11.183353+00:00
+relationship_social,人际关系,comment_b3ef3312da503063,bilibili,MBTI 16人格的优缺点大全！！！,我比较喜欢F人，有活人感,1,0.82,人际关系,我比较喜欢F人，有活人感,2026-05-05T13:39:00.713360+00:00
+relationship_social,人际关系,comment_2814a10d9efa0d11,bilibili,MBTI 16人格的优缺点大全！！！,感情不是负担，而是没有负担,1,0.79,人际关系,感情不是负担，而是没有负担,2026-05-05T13:39:00.713360+00:00
+relationship_social,人际关系,comment_8a0cfe3c773ce87d,bilibili,【MBTI】从夯到拉瑞平16人格（纯主观）,单纯懒得社交罢了，清净属于是,1,0.0,人际关系相关表达,单纯懒得社交罢了,2026-05-05T13:39:00.713360+00:00
+relationship_social,人际关系,comment_86ebe9c69551d7d4,bilibili,【MBTI】从夯到拉瑞平16人格（纯主观）,山药老师人品没问题，评价也公道,1,0.0,人际关系相关表达,山药老师人品没问题，评价也公道,2026-05-05T13:39:00.713360+00:00
+relationship_social,人际关系,comment_abacfc4655e023d2,bilibili,【虎扑】MBTI16型人格评分榜,estp跟一个[OK]简直完美的我们,1,0.92,人际关系,ESTP跟一个简直完美的我们,2026-05-05T13:47:11.183353+00:00
+emotion_help,情绪倾诉 / 求助,comment_e05a47e4847437a3,bilibili,【MBTI】从夯到拉瑞平16人格（纯主观）,求你别骂了[大哭],1,0.0,情绪求助表达,求你别骂了,2026-05-05T13:39:00.713360+00:00
+emotion_help,情绪倾诉 / 求助,comment_9fb00e1f545ce5bb,bilibili,mbti智商排名（大数据统计）,全科就真的不可不可,1,0.0,情绪宣泄表达,全科就真的不可不可,2026-05-05T13:39:00.713360+00:00
+emotion_help,情绪倾诉 / 求助,comment_72691ab2a3788566,bilibili,MBTI 16人格的优缺点大全！！！,INFJ怎么办，哦多克,1,0.0,情绪求助表达,INFJ怎么办，哦多克,2026-05-05T13:39:00.713360+00:00
+emotion_help,情绪倾诉 / 求助,comment_e66525fcd10bbb0c,bilibili,MBTI 16人格的优缺点大全！！！,真的，infj很討厭自己,1,0.0,情绪困扰表达,真的，infj很讨厌自己,2026-05-05T13:39:00.713360+00:00
+emotion_help,情绪倾诉 / 求助,comment_8307f0b622f99a1f,bilibili,【虎扑】MBTI16型人格评分榜,你确定快乐吗[脱单doge],1,0.0,情绪困惑表达,你确定快乐吗,2026-05-05T13:39:00.713360+00:00
+type_comparison,类型比较 / 刻板印象,comment_cfd10744ddde13f1,bilibili,sbti人格测试全图鉴从夯到拉排名,esfj也测到这个,1,0.0,类型比较表达,esfj也测到这个,2026-05-05T13:39:00.713360+00:00
+type_comparison,类型比较 / 刻板印象,comment_a109499feb9f9175,bilibili,sbti人格测试全图鉴从夯到拉排名,Enfj是这个加一,1,0.0,类型比较表达,Enfj是这个加一,2026-05-05T13:39:00.713360+00:00
+type_comparison,类型比较 / 刻板印象,comment_2b68ff5387baf375,bilibili,SBTI是什么梗【梗指南】,好多enfj是这个,1,0.0,类型比较表达,好多enfj是这个,2026-05-05T13:39:00.713360+00:00
+type_comparison,类型比较 / 刻板印象,comment_ebc1e0c5a137dcc8,bilibili,【MBTI】从夯到拉瑞平16人格（纯主观）,小蝶可以排到达利特,1,0.0,类型排行表达,小蝶可以排到达利特,2026-05-05T13:39:00.713360+00:00
+type_comparison,类型比较 / 刻板印象,comment_bf6e4e03fdddbaa4,bilibili,mbti智商排名（大数据统计）,ENTP应该排第一,1,0.0,类型排名表达,ENTP应该排第一,2026-05-05T13:39:00.713360+00:00

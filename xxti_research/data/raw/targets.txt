@@ -1,0 +1,7 @@
+# 每行一个公开链接。也可以直接用 targets.csv，CSV 更推荐。
+# 保存编码建议：UTF-8。
+#
+# 示例：
+# https://www.bilibili.com/video/BVxxxxxxxxxx
+# https://www.xiaohongshu.com/explore/xxxxxxxxxxxxxxxxxxxxxxxx
+# https://www.douyin.com/video/0000000000000000000

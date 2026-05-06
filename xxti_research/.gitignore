@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.py[cod]
+reports/edge-headless-profile/
+data/raw/html_pages/*.html

@@ -1,0 +1,2 @@
+﻿collected_at,platform,url,status
+2026-05-04T17:18:34.465896+00:00,tieba,https://tieba.baidu.com/p/3613979943,failed: HTTPError: HTTP Error 403: Forbidden

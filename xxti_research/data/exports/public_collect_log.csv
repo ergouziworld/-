@@ -1,0 +1,4 @@
+﻿collected_at,platform,url,status
+2026-05-04T17:03:36.759060+00:00,bilibili,https://www.bilibili.com/video/BV1AC4y1A7Zj/,failed: HTTPError: HTTP Error 412: Precondition Failed
+2026-05-04T17:03:39.023726+00:00,bilibili,https://www.bilibili.com/video/BV1tM4y1e7HF/,failed: HTTPError: HTTP Error 412: Precondition Failed
+2026-05-04T17:03:41.882792+00:00,bilibili,https://www.bilibili.com/video/BV1zM411y7qt/,failed: HTTPError: HTTP Error 412: Precondition Failed

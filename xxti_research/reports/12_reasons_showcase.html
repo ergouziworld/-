@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>人格测试评论动机 12 类展示</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1f2937;
+      --muted: #64748b;
+      --line: #dbe3ee;
+      --paper: #f8fafc;
+      --panel: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      letter-spacing: 0;
+    }
+    header {
+      min-height: 0;
+      display: grid;
+      grid-template-columns: minmax(280px, 0.86fr) minmax(420px, 1.14fr);
+      gap: 18px;
+      align-items: center;
+      padding: 20px clamp(16px, 3vw, 42px) 18px;
+      background:
+        linear-gradient(135deg, rgba(37,99,235,.12), transparent 32%),
+        linear-gradient(315deg, rgba(5,150,105,.13), transparent 36%),
+        #eef4f8;
+      border-bottom: 1px solid var(--line);
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(28px, 3.4vw, 46px);
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+    .lead {
+      margin: 0 0 14px;
+      max-width: 680px;
+      color: #334155;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      max-width: 680px;
+    }
+    .stat {
+      background: rgba(255,255,255,.78);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+    .stat b { display:block; font-size: 22px; }
+    .stat span { color: var(--muted); font-size: 12px; }
+    .chart {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+      box-shadow: 0 12px 34px rgba(15, 23, 42, .08);
+    }
+    .chart h2 { margin: 0 0 10px; font-size: 17px; }
+    .bar-row {
+      display: grid;
+      grid-template-columns: 132px minmax(80px, 1fr) 64px;
+      gap: 8px;
+      align-items: center;
+      margin: 6px 0;
+      font-size: 12px;
+    }
+    .bar-track {
+      height: 12px;
+      background: #e8eef5;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .bar-track span { display:block; height:100%; border-radius: 999px; }
+    .bar-value { text-align: right; font-weight: 700; }
+    .bar-value small { display:block; color: var(--muted); font-weight: 400; }
+    main { padding: 14px clamp(14px, 3vw, 42px) 34px; }
+    .nav {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 7px;
+      margin-bottom: 16px;
+    }
+    .nav-pill {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 8px 9px;
+      min-height: 44px;
+      font-size: 12px;
+    }
+    .nav-pill span { line-height: 1.25; }
+    .nav-pill strong { color: var(--accent); }
+    .reason-section {
+      border-top: 3px solid var(--accent);
+      padding: 13px 0 17px;
+    }
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(210px, 300px) minmax(280px, 1fr) 78px;
+      gap: 12px;
+      align-items: start;
+      margin-bottom: 8px;
+    }
+    .index { margin: 0 0 2px; color: var(--accent); font-weight: 800; font-size: 12px; }
+    h2 { margin: 0; font-size: 19px; letter-spacing: 0; }
+    .section-head p:not(.index) { margin: 0; color: #475569; line-height: 1.45; font-size: 13px; }
+    .section-head strong { color: var(--accent); font-size: 18px; text-align: right; }
+    .quote-list {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 7px;
+    }
+    .quote-card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      min-height: 120px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .quote {
+      margin: 0;
+      font-size: 12.5px;
+      line-height: 1.45;
+      overflow-wrap: anywhere;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: 8px;
+    }
+    .meta span {
+      border: 1px solid #d7e1ec;
+      border-radius: 999px;
+      padding: 2px 6px;
+      color: #475569;
+      font-size: 11px;
+      background: #f8fafc;
+    }
+    footer {
+      padding: 14px clamp(14px, 3vw, 42px);
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      background: #fff;
+      font-size: 12px;
+    }
+    @media (max-width: 1100px) {
+      header { grid-template-columns: 1fr; }
+      .quote-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .nav { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      header { padding-top: 24px; }
+      .stats { grid-template-columns: 1fr; }
+      .bar-row { grid-template-columns: 1fr; gap: 6px; }
+      .bar-value { text-align: left; }
+      .nav { grid-template-columns: 1fr; }
+      .section-head { grid-template-columns: 1fr; }
+      .section-head strong { text-align: left; }
+      .quote-list { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>人格测试评论动机的 12 种类型</h1>
+      <p class="lead">基于公开评论的全量分类结果，每一类选取 5 条代表性评论，用来展示人格测试内容下常见的评论动机。</p>
+      <div class="stats">
+        <div class="stat"><b>1981</b><span>进入全量处理的评论</span></div>
+        <div class="stat"><b>1981</b><span>保留进 12 类的评论</span></div>
+        <div class="stat"><b>60</b><span>课堂展示样本</span></div>
+      </div>
+    </div>
+    <div class="chart">
+      <h2>全量类别分布</h2>
+      <div class="bar-row"><div class="bar-label">身份展示 / 晒类型</div><div class="bar-track"><span style="width:65.0%;background:#2563eb"></span></div><div class="bar-value">297<small>15.0%</small></div></div><div class="bar-row"><div class="bar-label">寻找同类 / 归属</div><div class="bar-track"><span style="width:20.1%;background:#059669"></span></div><div class="bar-value">92<small>4.6%</small></div></div><div class="bar-row"><div class="bar-label">邀请互动 / 求判断</div><div class="bar-track"><span style="width:22.5%;background:#dc2626"></span></div><div class="bar-value">103<small>5.2%</small></div></div><div class="bar-row"><div class="bar-label">自我理解</div><div class="bar-track"><span style="width:83.2%;background:#7c3aed"></span></div><div class="bar-value">380<small>19.2%</small></div></div><div class="bar-row"><div class="bar-label">自我接纳</div><div class="bar-track"><span style="width:4.0%;background:#ca8a04"></span></div><div class="bar-value">11<small>0.6%</small></div></div><div class="bar-row"><div class="bar-label">自嘲玩梗</div><div class="bar-track"><span style="width:5.9%;background:#0891b2"></span></div><div class="bar-value">27<small>1.4%</small></div></div><div class="bar-row"><div class="bar-label">跟风娱乐</div><div class="bar-track"><span style="width:41.8%;background:#db2777"></span></div><div class="bar-value">191<small>9.6%</small></div></div><div class="bar-row"><div class="bar-label">稀有 / 特别感</div><div class="bar-track"><span style="width:5.3%;background:#4f46e5"></span></div><div class="bar-value">24<small>1.2%</small></div></div><div class="bar-row"><div class="bar-label">质疑批评</div><div class="bar-track"><span style="width:100.0%;background:#16a34a"></span></div><div class="bar-value">457<small>23.1%</small></div></div><div class="bar-row"><div class="bar-label">人际关系</div><div class="bar-track"><span style="width:19.5%;background:#ea580c"></span></div><div class="bar-value">89<small>4.5%</small></div></div><div class="bar-row"><div class="bar-label">情绪倾诉 / 求助</div><div class="bar-track"><span style="width:10.1%;background:#0f766e"></span></div><div class="bar-value">46<small>2.3%</small></div></div><div class="bar-row"><div class="bar-label">类型比较 / 刻板印象</div><div class="bar-track"><span style="width:57.8%;background:#9333ea"></span></div><div class="bar-value">264<small>13.3%</small></div></div>
+    </div>
+  </header>
+  <main>
+    <nav class="nav"><a class="nav-pill" href="#identity_display" style="--accent:#2563eb"><span>身份展示 / 晒类型</span><strong>297</strong></a><a class="nav-pill" href="#seek_similar" style="--accent:#059669"><span>寻找同类 / 归属</span><strong>92</strong></a><a class="nav-pill" href="#invite_interaction" style="--accent:#dc2626"><span>邀请互动 / 求判断</span><strong>103</strong></a><a class="nav-pill" href="#self_understanding" style="--accent:#7c3aed"><span>自我理解</span><strong>380</strong></a><a class="nav-pill" href="#self_acceptance" style="--accent:#ca8a04"><span>自我接纳</span><strong>11</strong></a><a class="nav-pill" href="#self_mockery" style="--accent:#0891b2"><span>自嘲玩梗</span><strong>27</strong></a><a class="nav-pill" href="#trend_entertainment" style="--accent:#db2777"><span>跟风娱乐</span><strong>191</strong></a><a class="nav-pill" href="#rarity_uniqueness" style="--accent:#4f46e5"><span>稀有 / 特别感</span><strong>24</strong></a><a class="nav-pill" href="#skepticism_critique" style="--accent:#16a34a"><span>质疑批评</span><strong>457</strong></a><a class="nav-pill" href="#relationship_social" style="--accent:#ea580c"><span>人际关系</span><strong>89</strong></a><a class="nav-pill" href="#emotion_help" style="--accent:#0f766e"><span>情绪倾诉 / 求助</span><strong>46</strong></a><a class="nav-pill" href="#type_comparison" style="--accent:#9333ea"><span>类型比较 / 刻板印象</span><strong>264</strong></a></nav>
+    <section class="reason-section" id="identity_display" style="--accent:#2563eb"><div class="section-head"><div><p class="index">01</p><h2>身份展示 / 晒类型</h2></div><p>把人格测试结果当作自我标签，直接表达“我是谁”。</p><strong>297 条</strong></div><div class="quote-list"><article class="quote-card"><p class="quote">INTP[微笑]</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">ENFP-T路过</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">intp[微笑]</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">isfp日常消失</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">我是intj-a</p><div class="meta"><span>bilibili</span></div></article></div></section><section class="reason-section" id="seek_similar" style="--accent:#059669"><div class="section-head"><div><p class="index">02</p><h2>寻找同类 / 归属</h2></div><p>寻找相同类型的人，获得被理解、被接住的感觉。</p><strong>92 条</strong></div><div class="quote-list"><article class="quote-card"><p class="quote">找到同类了😭😭😭</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">有入跟我一样不🤔</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">ESFP没得的么</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">有没有人跟我一样的</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">有没有跟我一样的？</p><div class="meta"><span>bilibili</span></div></article></div></section><section class="reason-section" id="invite_interaction" style="--accent:#dc2626"><div class="section-head"><div><p class="index">03</p><h2>邀请互动 / 求判断</h2></div><p>请别人测试、帮忙判断类型，或引发评论区讨论。</p><strong>103 条</strong></div><div class="quote-list"><article class="quote-card"><p class="quote">我不允许谁没有测</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">我不允许谁没有测</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">我不允许谁没有测</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">那我是intj？</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">intj喜欢什么</p><div class="meta"><span>bilibili</span></div></article></div></section><section class="reason-section" id="self_understanding" style="--accent:#7c3aed"><div class="section-head"><div><p class="index">04</p><h2>自我理解</h2></div><p>用测试解释自己的性格、行为、矛盾和经历。</p><strong>380 条</strong></div><div class="quote-list"><article class="quote-card"><p class="quote">感觉我在左右脑互博</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">我intp经常走神</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">矛盾集合体[嗑瓜子]</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">estp我之前测的是entp啊</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">我也是infp，差不多也是这样</p><div class="meta"><span>bilibili</span></div></article></div></section><section class="reason-section" id="self_acceptance" style="--accent:#ca8a04"><div class="section-head"><div><p class="index">05</p><h2>自我接纳</h2></div><p>借由分类结果接受自己的特点，形成和解感。</p><strong>11 条</strong></div><div class="quote-list"><article class="quote-card"><p class="quote">hhh说不定是潜在的优点呢</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">不喜欢自己，但喜欢理想化的自己或性转的自己</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">如果不接纳自己，要求自己当enfp更累</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">你就是你，没必要跟自己过不去</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">我就确定了这个才是我</p><div class="meta"><span>bilibili</span></div></article></div></section><section class="reason-section" id="self_mockery" style="--accent:#0891b2"><div class="section-head"><div><p class="index">06</p><h2>自嘲玩梗</h2></div><p>用人格标签自黑、调侃、缓解尴尬或压力。</p><strong>27 条</strong></div><div class="quote-list"><article class="quote-card"><p class="quote">我必是垫底</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">我是英语傻子</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">对不起，给intp丢脸了</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">测了三次都是小丑</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">我是屌丝</p><div class="meta"><span>bilibili</span></div></article></div></section><section class="reason-section" id="trend_entertainment" style="--accent:#db2777"><div class="section-head"><div><p class="index">07</p><h2>跟风娱乐</h2></div><p>把测试当作热点、游戏或梗来参与。</p><strong>191 条</strong></div><div class="quote-list"><article class="quote-card"><p class="quote">这个测得好准啊</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">这个测得好准啊</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">纯分享，测就完了</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">enfj要笑吐了</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">istp狠狠真实</p><div class="meta"><span>bilibili</span></div></article></div></section><section class="reason-section" id="rarity_uniqueness" style="--accent:#4f46e5"><div class="section-head"><div><p class="index">08</p><h2>稀有 / 特别感</h2></div><p>强调某类稀有、特别，或自己与众不同。</p><strong>24 条</strong></div><div class="quote-list"><article class="quote-card"><p class="quote">那估计就没几个了</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">INTJ女可太少了</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">只有3%的人，真的少</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">我只能说这个真是少数么？</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">我们这种人很少么</p><div class="meta"><span>bilibili</span></div></article></div></section><section class="reason-section" id="skepticism_critique" style="--accent:#16a34a"><div class="section-head"><div><p class="index">09</p><h2>质疑批评</h2></div><p>质疑测试准确性、批评刻板印象或分类逻辑。</p><strong>457 条</strong></div><div class="quote-list"><article class="quote-card"><p class="quote">严重怀疑刻板印象</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">信这个的这辈子有了</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">intp还真有点准</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">这个靠谱吗</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">这音乐判定没啥逻辑的</p><div class="meta"><span>bilibili</span></div></article></div></section><section class="reason-section" id="relationship_social" style="--accent:#ea580c"><div class="section-head"><div><p class="index">10</p><h2>人际关系</h2></div><p>用人格类型解释朋友、恋爱、相处和社交偏好。</p><strong>89 条</strong></div><div class="quote-list"><article class="quote-card"><p class="quote">我比较喜欢F人，有活人感</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">感情不是负担，而是没有负担</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">单纯懒得社交罢了</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">山药老师人品没问题，评价也公道</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">ESTP跟一个简直完美的我们</p><div class="meta"><span>bilibili</span></div></article></div></section><section class="reason-section" id="emotion_help" style="--accent:#0f766e"><div class="section-head"><div><p class="index">11</p><h2>情绪倾诉 / 求助</h2></div><p>借人格类型表达困扰、焦虑、内耗或寻求建议。</p><strong>46 条</strong></div><div class="quote-list"><article class="quote-card"><p class="quote">求你别骂了</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">全科就真的不可不可</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">INFJ怎么办，哦多克</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">真的，infj很讨厌自己</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">你确定快乐吗</p><div class="meta"><span>bilibili</span></div></article></div></section><section class="reason-section" id="type_comparison" style="--accent:#9333ea"><div class="section-head"><div><p class="index">12</p><h2>类型比较 / 刻板印象</h2></div><p>比较不同类型，归纳类型特点或讨论刻板印象。</p><strong>264 条</strong></div><div class="quote-list"><article class="quote-card"><p class="quote">esfj也测到这个</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">Enfj是这个加一</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">好多enfj是这个</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">小蝶可以排到达利特</p><div class="meta"><span>bilibili</span></div></article><article class="quote-card"><p class="quote">ENTP应该排第一</p><div class="meta"><span>bilibili</span></div></article></div></section>
+  </main>
+  <footer>Generated 2026-05-05 22:22. Source: classified_12_reasons_full.csv.</footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+﻿comment_id,platform,post_context,comment_text,api_relevance,confidence,reason_short,model,judged_at
+comment_aa90cfa365339078,reddit,personality quiz results,I got the rare type and now I need everyone to take this too.,relevant,0.9,提到稀有人格并邀测,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_e50196082655d3db,bilibili,3分钟介绍16型人格,这个是什么,relevant,0.7,询问内容是什么,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_87917ad64bfaf994,bilibili,3分钟介绍16型人格,好用 可用,relevant,0.7,评价工具好用,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_b6764e531d5a4d38,bilibili,3分钟介绍16型人格,來試試,relevant,0.8,表示想试测,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_c731739288308146,bilibili,3分钟介绍16型人格,[吃瓜],irrelevant,0.8,纯表情互动,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_1f53084e405cfda3,bilibili,3分钟介绍16型人格,这个可以用,relevant,0.7,评价可用/工具,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_2b534227f99e8ad0,bilibili,3分钟介绍16型人格,up是………给………,irrelevant,0.6,谈UP主非人格话题,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_c61b0a653f73f30b,bilibili,3分钟介绍16型人格,这个是官方的吗,relevant,0.8,询问是否官方,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_b859ad96c6e1af76,bilibili,3分钟介绍16型人格,没招了[笑哭]宝剑哥,irrelevant,0.6,与人格无关,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_3e5e2a23362bb96f,bilibili,3分钟介绍16型人格,快乐万岁！自由万岁！理想万岁！浪漫万岁！,uncertain,0.5,语句笼统含义不明,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_599f991a8dbc1d4e,bilibili,3分钟介绍16型人格,@发明家兔司机,irrelevant,0.9,仅@用户,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_64a0d779cda8c896,bilibili,MBTI 16人格的优缺点大全！！！,Up主，我提个建议，像这种很多个模块的可以在进度条设置分开，方便大家查找自己喜欢的模块[打call],irrelevant,0.9,建议视频进度条,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_14d4433e0a1c990e,bilibili,SBTI是什么梗【梗指南】,正版链接：:host{display:inline-flex;align-items:center}https://b23.tv/9MfbxHA，,irrelevant,0.9,仅分享链接,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_b1102b5f360bc24c,bilibili,SBTI是什么梗【梗指南】,神了,uncertain,0.6,情绪化反应含义模糊,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_732f20b588960e2d,bilibili,SBTI是什么梗【梗指南】,[傲娇],irrelevant,0.7,纯表情/梗,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_c17219c8be0e3049,bilibili,SBTI是什么梗【梗指南】,有没有一样的？,relevant,0.85,询问是否同类型,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_5940f6b7880fa440,bilibili,SBTI是什么梗【梗指南】,校园墙的😵,uncertain,0.5,含义模糊需上下文,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_5ce88dd4f71cc1a6,bilibili,SBTI是什么梗【梗指南】,翻遍评论区好像没有我这个[吃瓜],relevant,0.8,找不到与自己相同,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_78d0ba4579824257,bilibili,SBTI是什么梗【梗指南】,马喽集合，一起上树[笑哭],uncertain,0.4,表达含义不明确,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_237f4a2f4a9a1767,bilibili,SBTI是什么梗【梗指南】,[25年度表情包_一][25年度表情包_起][25年度表情包_摸][25年度表情包_凹][25年度表情包_猫],irrelevant,0.9,仅表情包,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_3afedf45f947f9cc,bilibili,SBTI是什么梗【梗指南】,我不发朋友圈，我发b友圈（话说lover好少啊）[辣眼睛],irrelevant,0.7,谈发布平台非人格,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_50e98c9f3f530d75,bilibili,SBTI是什么梗【梗指南】,卧槽 还有这种,uncertain,0.6,感叹含义模糊,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_f629b8cdcddd39a4,bilibili,SBTI是什么梗【梗指南】,啊这？,uncertain,0.5,疑问语气不明确,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_e0ae38e78a485f44,bilibili,SBTI是什么梗【梗指南】,我已急哭[星绘·沐春灼华 应援装扮_哭],uncertain,0.5,情绪反应不明指向,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_c80f016be29200cf,bilibili,SBTI是什么梗【梗指南】,一切的一切都是为了疯狂地在互联网把爱做起来,uncertain,0.5,表述泛泛语义模糊,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_b5632e05916a7c5f,bilibili,SBTI是什么梗【梗指南】,[保佑],irrelevant,0.9,纯表情互动,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_b68d7ae82429130c,bilibili,SBTI是什么梗【梗指南】,尤物能来这里集合吗💅🏻,irrelevant,0.6,询问人群聚集非人格,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_5c0a9a7afdf12b75,bilibili,SBTI是什么梗【梗指南】,有入跟我一样不🤔,relevant,0.85,询问是否同类型,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_406d1881fe2619a7,bilibili,SBTI是什么梗【梗指南】,文本,irrelevant,0.7,无意义占位,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
+comment_596d464f8f3a6304,bilibili,SBTI是什么梗【梗指南】,[mujica夜愿华章表情包_思考][mujica夜愿华章表情包_思考][mujica夜愿华章表情包_思考],irrelevant,0.9,纯表情包,gpt-5-mini,2026-05-05T04:45:02.178540+00:00
